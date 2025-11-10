@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Manav Sampada — Digital HR for Government Employees</title>
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#0f6f6f;
+      --accent-2:#0b4f4f;
+      --radius:12px;
+      --shadow: 0 8px 30px rgba(17,24,39,0.06);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    html,body{
+      height:100%;
+      margin:0;
+      background: linear-gradient(180deg, var(--bg) 0%, #eef4f6 100%);
+      color:#0f172a;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.55;
+    }
+
+    .wrap{
+      max-width:960px;
+      margin:48px auto;
+      padding:28px;
+    }
+
+    header.site-header{
+      display:flex;
+      align-items:center;
+      gap:16px;
+      margin-bottom:20px;
+    }
+
+    .logo {
+      width:68px;
+      height:68px;
+      border-radius:14px;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow: 0 6px 18px rgba(11,79,79,0.18);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:#fff;
+      font-weight:700;
+      font-size:18px;
+    }
+
+    h1{
+      margin:0;
+      font-size:28px;
+      letter-spacing:-0.2px;
+    }
+
+    .lead{
+      margin-top:12px;
+      font-size:15px;
+      color:var(--muted);
+      max-width:78ch;
+    }
+
+    main.card{
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:28px;
+      margin-top:22px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:22px;
+    }
+
+    section h2{
+      margin:0 0 10px 0;
+      font-size:20px;
+      color:#05283a;
+    }
+
+    section p{
+      margin:0 0 12px 0;
+      color:#1f2d3d;
+    }
+
+    h3{
+      margin:14px 0 8px 0;
+      font-size:16px;
+      color:#073041;
+    }
+
+    .meta{
+      display:flex;
+      gap:12px;
+      align-items:center;
+      margin-top:8px;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    .cta{
+      display:inline-block;
+      margin-top:18px;
+      text-decoration:none;
+      background:linear-gradient(90deg,var(--accent),var(--accent-2));
+      color:#fff;
+      padding:10px 16px;
+      border-radius:10px;
+      box-shadow:0 6px 18px rgba(11,79,79,0.12);
+      font-weight:600;
+    }
+
+    footer{
+      margin-top:20px;
+      font-size:13px;
+      color:var(--muted);
+      text-align:center;
+    }
+
+    @media (min-width:760px){
+      .grid{
+        grid-template-columns: 1fr 360px;
+        align-items:start;
+      }
+      .aside{
+        padding-left:18px;
+        border-left:1px solid #eef3f5;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site-header" role="banner">
+      <div class="logo" aria-hidden="true">MS</div>
+      <div>
+        <h1>Manav Sampada — Digital HR for Government Employees</h1>
+        <div class="lead">A practical overview of how the Manav Sampada portal supports employee service records, leave management, transfers, and verification in a secure online environment.</div>
+      </div>
+    </header>
+
+    <main class="card" role="main">
+      <div class="grid">
+        <article>
+          <section aria-labelledby="intro">
+            <h2 id="intro">Introduction</h2>
+            <p>The Manav Sampada system is a unified human resource management portal developed to move government employee administration into a digital-first workflow. For many staff members, the first step is <a href="https://manav-sampadaup.com/" target="_blank" rel="noopener">MP Bhulekh</a> followed by account creation and access through the Manav Sampada login area. From this single entry point, users can manage their service book, submit leave applications, and track transfer requests without visiting offices in person.</p>
+          </section>
+
+          <section aria-labelledby="purpose">
+            <h2 id="purpose">Why Manav Sampada Exists</h2>
+            <p>Manav Sampada centralizes essential employee information so departments can rely on consistent, searchable records. By replacing scattered paper files with a secure database, the portal reduces administrative delays and supports better decision-making. The centralized approach improves transparency and establishes one authoritative source for pay records, postings, promotions, and leave history.</p>
+          </section>
+
+          <section aria-labelledby="process">
+            <h2 id="process">Core Online Processes</h2>
+
+            <h3>Registration and Login</h3>
+            <p>Employees begin by registering with their employee code, date of birth, and a registered mobile number. A verification step confirms identity and activates a personal dashboard. The dashboard presents an overview of service details and direct links to common actions such as applying for leave, checking transfer status, and requesting record corrections.</p>
+
+            <h3>Applying for Leave</h3>
+            <p>Submitting a leave application is handled entirely through the portal. The employee selects the leave type, indicates dates, and provides any required justification. The form is pre-populated with the employee's official details so manual entry is minimal and consistent. Once submitted, the request is forwarded to the responsible officer for review and a decision is recorded digitally.</p>
+
+            <h3>Transfer and Service Book Updates</h3>
+            <p>Transfer requests and updates to the service book are also processed online. When a change is approved, the portal updates the digital service book, creating an auditable trail. This ensures that subsequent payroll and seniority calculations use the most recent verified information.</p>
+          </section>
+
+          <section aria-labelledby="verification">
+            <h2 id="verification">Verification and Approvals</h2>
+            <p>Verification is conducted by authorized officers who review submitted documents and entries. After confirmation, records are marked as verified to prevent unauthorized edits. The verification workflow includes notifications that inform the applicant of the outcome, and administrators can generate reports that track pending and completed verifications.</p>
+          </section>
+
+          <section aria-labelledby="benefits">
+            <h2 id="benefits">Benefits and Impact</h2>
+            <p>Adoption of the portal reduces travel and administrative overhead for employees, while enabling managers to make timely, data-driven decisions. The system lowers the margin for clerical error and strengthens accountability through timestamped actions and role-based access controls. The net effect is faster processing of routine HR tasks and more reliable record keeping across departments.</p>
+          </section>
+
+          <section aria-labelledby="conclusion">
+            <h2 id="conclusion">Conclusion</h2>
+            <p>Manav Sampada modernizes traditional HR practices by consolidating employee services on a secure digital platform. With registration, login, leave application, transfer processing, and formal verification all available online, the portal creates a clear, auditable path for employee administration. As departments continue integrating their processes, the system offers measurable gains in speed, transparency, and accuracy.</p>
+          </section>
+        </article>
+
+        <aside class="aside" aria-labelledby="quick">
+          <h2 id="quick">Quick Overview</h2>
+          <p class="meta">Who benefits: government employees and HR administrators.</p>
+          <p class="meta">Where to start: visit ehrms.nic.in and complete registration.</p>
+          <p class="meta">Key features: digital service book, leave application, transfer management, and verification.</p>
+          <a class="cta" href="https://ehrms.nic.in/" target="_blank" rel="noopener">Open Manav Sampada</a>
+        </aside>
+      </div>
+    </main>
+
+    <footer role="contentinfo">
+      <p>Content designed for clarity and ease of presentation. Replace placeholder links with local state portals if applicable.</p>
+    </footer>
+  </div>
+</body>
+</html>
